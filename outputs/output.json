@@ -1,0 +1,138 @@
+[
+  {
+    "domain": "postman.com",
+    "company_name": "Postman",
+    "entity_type": "company",
+    "overview": "Postman provides API engineering tools that help teams move from development to production faster with higher accuracy and fewer tokens. Its platform includes API discovery, testing, mocking, monitoring, CI integration, and performance testing, along with AI-powered features like the Context Graph and Fabric gateway.",
+    "target_audience": [
+      "Developers",
+      "API teams",
+      "and organizations looking to streamline API lifecycle management and integrate AI into their workflows."
+    ],
+    "contact_emails": [],
+    "leadership": [],
+    "phone_numbers": [],
+    "locations": [],
+    "linkedin_profiles": [],
+    "confidence_score": 0.5,
+    "sources": [
+      {
+        "url": "https://postman.com",
+        "information_type": "homepage"
+      }
+    ],
+    "missing_information": [
+      "public contact emails",
+      "public professional phone number",
+      "broad public location",
+      "LinkedIn profile",
+      "leadership members"
+    ],
+    "processing_status": "success",
+    "errors": []
+  },
+  {
+    "domain": "supabase.com",
+    "company_name": "Supabase",
+    "entity_type": "company",
+    "overview": "Supabase is an open‑source backend platform that provides developers with a Postgres database, authentication, storage, and real‑time APIs. It enables rapid application development while keeping users in control of their data and infrastructure.",
+    "target_audience": [
+      "Developers",
+      "startups",
+      "and enterprises building web and mobile applications that require a scalable",
+      "developer‑friendly backend."
+    ],
+    "contact_emails": [
+      {
+        "email": "support@supabase.io",
+        "source_url": "https://supabase.com/dashboard/projects",
+        "context": "Support email listed on the dashboard projects page"
+      }
+    ],
+    "leadership": [],
+    "phone_numbers": [],
+    "locations": [],
+    "linkedin_profiles": [],
+    "confidence_score": 0.7,
+    "sources": [
+      {
+        "url": "https://supabase.com",
+        "information_type": "homepage"
+      },
+      {
+        "url": "https://supabase.com/contact/sales",
+        "information_type": "sales contact page"
+      },
+      {
+        "url": "https://supabase.com/dashboard/projects",
+        "information_type": "support contact page"
+      }
+    ],
+    "missing_information": [
+      "public professional phone number",
+      "broad public location",
+      "LinkedIn profile",
+      "leadership members"
+    ],
+    "processing_status": "success",
+    "errors": []
+  },
+  {
+    "domain": "vapi.ai",
+    "company_name": "Vapi",
+    "entity_type": "company",
+    "overview": "Vapi is a unified platform that enables enterprises to build, test, and deploy advanced voice AI agents at scale. The platform offers real‑time monitoring, enterprise‑grade configurability, and compliance with SOC 2, HIPAA, and PCI standards.",
+    "target_audience": [
+      "Enterprises",
+      "developers",
+      "and voice AI builders seeking scalable",
+      "low‑latency voice solutions"
+    ],
+    "contact_emails": [],
+    "leadership": [
+      {
+        "name": "Jordan Dearsley",
+        "role": "Founder & CEO",
+        "linkedin_url": null,
+        "source_url": "https://vapi.ai/vapicon-2026?coupon=THECODE50&tcad=1"
+      },
+      {
+        "name": "Nikhil Gupta",
+        "role": "Founder & CTO",
+        "linkedin_url": null,
+        "source_url": "https://vapi.ai/vapicon-2026?coupon=THECODE50&tcad=1"
+      }
+    ],
+    "phone_numbers": [],
+    "locations": [
+      {
+        "location": "San Francisco, CA",
+        "source_url": "https://vapi.ai/vapicon-2026?coupon=THECODE50&tcad=1",
+        "context": "Event venue"
+      }
+    ],
+    "linkedin_profiles": [],
+    "confidence_score": 0.75,
+    "sources": [
+      {
+        "url": "https://vapi.ai",
+        "information_type": "homepage"
+      },
+      {
+        "url": "https://vapi.ai/customers",
+        "information_type": "customers"
+      },
+      {
+        "url": "https://vapi.ai/vapicon-2026?coupon=THECODE50&tcad=1",
+        "information_type": "event"
+      }
+    ],
+    "missing_information": [
+      "public contact emails",
+      "public professional phone number",
+      "LinkedIn profile"
+    ],
+    "processing_status": "success",
+    "errors": []
+  }
+]
